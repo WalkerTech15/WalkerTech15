@@ -1,31 +1,21 @@
-## Profile
+<p align="center"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="72" alt="United States flag" /></p>
+<h1 align="center">WalkerTech</h1>
+<p align="center"><b>Cybersecurity labs &amp; project builds</b></p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=walkertech15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F313319573%3Fu%3Dae3199af8a62a36e7d4b1b13fba3b91ffe55f943%26v%3D4" alt="walkertech15 hero visual" />
+  <a href="https://www.youtube.com/@WalkerTech15"><img src="https://img.shields.io/badge/YouTube-Watch%20WalkerTech-B22234?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Watch WalkerTech on YouTube" /></a>
+  <a href="https://github.com/WalkerTech15/america-atlas"><img src="https://img.shields.io/badge/GitHub-America%20Atlas-3C3B6E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore America Atlas on GitHub" /></a>
 </p>
 
-**Walker** · Frontend or full-stack engineer
+## YouTube
 
-## About
+Hey, I’m Walker. On [WalkerTech](https://www.youtube.com/@WalkerTech15), I share cybersecurity labs and show how I build my projects.
 
-> Cybersecurity &amp; IT Support | Web Development | Python, Linux &amp; Networking | France
+## Featured project: [America Atlas](https://github.com/WalkerTech15/america-atlas)
 
-- 📍 Based in **France**
-- 👥 **44** followers · **26** following
+**In development.** I’m building an interactive atlas to explore how the United States changed over time. So far, I’ve built the landing page and written the roadmap. Next up: getting the map on screen so you can explore it yourself.
 
-*Small, useful work over vague claims.*
-
-## Stack
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-## Signals
-
-<table>
-<tr><td align="center"><b>9</b><br/><sub>repos</sub></td><td align="center"><b>4</b><br/><sub>stars</sub></td><td align="center"><b>396</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Projects
+## More projects
 
 <table>
   <tr>
@@ -54,12 +44,9 @@
   </tr>
 </table>
 
-## Contact
+## What I work with
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=walkertech15&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F313319573%3Fu%3Dae3199af8a62a36e7d4b1b13fba3b91ffe55f943%26v%3D4" alt="walkertech15 social visual" />
-</p>
+JavaScript · TypeScript · HTML · CSS · PHP · Python · Linux · Networking
 
-<a href="https://github.com/walkertech15">GitHub</a>
+Based in France.
 
-<p align="center"><sub>Walker · <a href="https://www.gitskins.com/readme-generator?template=community-ashish-singh-chauhan-vfvk">Ashish Singh Chauhan</a> template by <a href="https://www.gitskins.com/creators/ashish11-cyber">@ashish11-cyber</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
