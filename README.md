@@ -1,52 +1,68 @@
-<p align="center"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1fa-1f1f8.png" width="72" alt="United States flag" /></p>
-<h1 align="center">WalkerTech</h1>
-<p align="center"><b>Cybersecurity labs &amp; project builds</b></p>
-
 <p align="center">
-  <a href="https://www.youtube.com/@WalkerTech15"><img src="https://img.shields.io/badge/YouTube-Watch%20WalkerTech-B22234?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Watch WalkerTech on YouTube" /></a>
-  <a href="https://github.com/WalkerTech15/america-atlas"><img src="https://img.shields.io/badge/GitHub-America%20Atlas-3C3B6E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore America Atlas on GitHub" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=walkertech15"><img src="https://www.gitskins.com/api/section/hero?username=walkertech15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F313319573%3Fu%3Dae3199af8a62a36e7d4b1b13fba3b91ffe55f943%26v%3D4" alt="walkertech15 hero visual" /></a>
 </p>
 
-## YouTube
+<p align="center"><b>Walker</b> · Frontend or full-stack engineer<br/><sub>Cybersecurity &amp; IT Support | Web Development | Python, Linux &amp; Networking | France</sub></p>
 
-Hey, I’m Walker. On [WalkerTech](https://www.youtube.com/@WalkerTech15), I share cybersecurity labs and show how I build my projects.
+<p align="center"><a href="https://github.com/walkertech15">GitHub</a></p>
 
-## Featured project: [America Atlas](https://github.com/WalkerTech15/america-atlas)
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-**In development.** I’m building an interactive atlas to explore how the United States changed over time. So far, I’ve built the landing page and written the roadmap. Next up: getting the map on screen so you can explore it yourself.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=walkertech15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F313319573%3Fu%3Dae3199af8a62a36e7d4b1b13fba3b91ffe55f943%26v%3D4" alt="walkertech15 projects visual" />
+</p>
 
-## More projects
+- [SaintPierre-Weather](https://github.com/WalkerTech15/SaintPierre-Weather) · ★ 1 — A major school project: live weather, forecasts, interactive map, favourites, French/English support
+- [CarterPCs-Creative-Concept](https://github.com/WalkerTech15/CarterPCs-Creative-Concept) · ★ 1 — An independent, unofficial interactive web concept inspired by CarterPCs’ technology content. Not cl
+- [Local-Agent](https://github.com/WalkerTech15/Local-Agent) · ★ 1 — A personal project exploring a local AI assistant, practical AI workflows, and privacy-aware computi
+- [Matrix-LED](https://github.com/WalkerTech15/Matrix-LED) · ★ 1
+- [Zephium](https://github.com/WalkerTech15/Zephium) · ★ 0 — A fast, fully-featured browser and work environment reimagined for you and your agents
+- [america-atlas](https://github.com/WalkerTech15/america-atlas) · ★ 0 — An interactive digital atlas of the United States exploring American history, territorial expansion,
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/WalkerTech15/CarterPCs-Creative-Concept">CarterPCs Portfolio Concept</a></h3>
-      <p>An unofficial portfolio concept inspired by CarterPCs. Work in progress.</p>
-      <p><a href="https://github.com/WalkerTech15/CarterPCs-Creative-Concept">Source repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://911-fan-made-website-dist.vercel.app/">Porsche 911 Fan Website</a></h3>
-      <p>An unofficial fan-made website focused on the Porsche 911.</p>
-      <p><a href="https://github.com/WalkerTech15/911-fan-made-website-">Source repository</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/WalkerTech15/SaintPierre-Weather">Saint-Pierre Weather</a></h3>
-      <p>A weather dashboard with forecasts, maps, favorites, and French and English support.</p>
-      <p><a href="https://github.com/WalkerTech15/SaintPierre-Weather">Source repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/WalkerTech15/Local-Agent">Local Agent</a></h3>
-      <p>A local AI assistant project exploring privacy-aware, permission-controlled workflows.</p>
-      <p><a href="https://github.com/WalkerTech15/Local-Agent">Source repository</a></p>
-    </td>
-  </tr>
-</table>
+</details>
 
-## What I work with
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-JavaScript · TypeScript · HTML · CSS · PHP · Python · Linux · Networking
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=walkertech15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F313319573%3Fu%3Dae3199af8a62a36e7d4b1b13fba3b91ffe55f943%26v%3D4" alt="walkertech15 stack visual" />
+</p>
 
-Based in France.
+</details>
 
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>8</b> public repositories, <b>4</b> stars, <b>521</b> contributions in the last year, a longest streak of <b>10</b> days and <b>45</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=walkertech15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F313319573%3Fu%3Dae3199af8a62a36e7d4b1b13fba3b91ffe55f943%26v%3D4" alt="walkertech15 stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=walkertech15&theme=neon" alt="walkertech15 contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=walkertech15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F313319573%3Fu%3Dae3199af8a62a36e7d4b1b13fba3b91ffe55f943%26v%3D4" alt="walkertech15 social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Walker · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=walkertech15">GitSkins</a></sub></p>
